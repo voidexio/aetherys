@@ -1,5 +1,7 @@
 # Aetherys
 
+<p align="center"><img src="https://raw.githubusercontent.com/voidexio/aetherys/main/Aetherys-Moonlit-Sanctuary.gif" alt="Aetherys" width="100%"></p>
+
 **A cozy fantasy life-sim RPG for Discord.** Forage, fish, farm and chop wood, travel between places, collect items, level up your skills, and come back each day.
 
 The long-term vision is classless, permanent progression with both active and idle play, plus optional combat.
