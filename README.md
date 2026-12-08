@@ -9,11 +9,9 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/voidexio/aetherys/main/Aetherys-Moonlit-Sanctuary.gif" alt="Aetherys" width="100%"></p>
 
-**A cozy fantasy life-sim RPG for Discord.** Forage, fish, farm and chop wood, travel between places, collect items, level up your skills, and come back each day.
-
 The long-term vision is classless, permanent progression with both active and idle play, plus optional combat.
 
-> 🚧 **Status:** Early development. The core game is running and gathering has started.
+> 🚧 **Status:** Early development. The core game, gathering and idle play are running.
 
 ## Commands
 
@@ -27,7 +25,7 @@ The long-term vision is classless, permanent progression with both active and id
 | `/farm` | Tend your farm (level 2+) |
 | `/travel <location>` | Move to another location |
 | `/chop` | Chop wood (Whisperwood Grove, needs a hatchet) |
-| `/idle` | Keep doing an activity while you're away ([[Idle]]) |
+| `/idle` | Keep doing an activity while you're away ([wiki](../../wiki/Idle)) |
 | &nbsp;&nbsp;└ `start <activity>` | Start an activity |
 | &nbsp;&nbsp;└ `status` | See what's ready to collect |
 | &nbsp;&nbsp;└ `claim` | Collect what you gathered |
@@ -43,6 +41,7 @@ The long-term vision is classless, permanent progression with both active and id
 - **Energy:** Activities cost energy. You have up to 100, and it refills slowly over time (full in about 5 hours).
 - **Levels and skills:** Every activity earns character XP. Foraging, Fishing, Farming and Woodcutting also level up on their own as you practise them.
 - **Locations:** Some activities only happen in certain places. Use `/travel` to get there. Travel is free.
+- **Idle play:** Start an activity with `/idle start` and it keeps going while you're away. It uses no energy and gives items and half XP, but no Aether Shards. Time counts up to a limit that grows with your level (30 minutes at first, up to 8 hours).
 - **Tools:** Some activities need a tool in your inventory. Tools are never used up.
 - **Aether Shards 💎:** Crystallized aether from the realm of Aetherys, the game's currency. New players start with 25.
 - **Daily reward:** Shards and energy every day, with a bonus that grows for each day in a row (up to 7 days).
@@ -54,9 +53,9 @@ More detail is in the [Wiki](../../wiki).
 
 | Phase | Status |
 | --- | --- |
-| 1. Game Foundation | 🟡 Mostly built |
+| 1. Game Foundation | ✅ Done |
 | 2. World & Exploration | 🟡 Started |
-| 3. Gathering & Skills | 🟡 Started |
+| 3. Gathering & Skills | ✅ Done |
 | 4. Crafting & Equipment | ⚪ Planned |
 | 5. Combat & Adventure | ⚪ Planned |
 | 6. Housing & Lifestyle | ⚪ Planned |
