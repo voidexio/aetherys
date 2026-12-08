@@ -68,4 +68,4 @@ Python, discord.py, PostgreSQL and Docker.
 
 ## Legal
 
-[Terms of Service & Privacy Policy](https://gist.github.com/voidexio/88d06c1f0508893723463d24c9286b1a)
+[Terms of Service & Privacy Policy](https://github.com/voidexio/aetherys/blob/main/TERMS.md)
