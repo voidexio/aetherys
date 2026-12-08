@@ -1,4 +1,11 @@
-# Aetherys
+<h1 align="center">Aetherys</h1>
+
+<p align="center">
+  <strong>A cozy fantasy life-sim RPG for Discord.</strong>
+  <br>
+  Forage, fish, farm and chop wood, travel between places, collect items,
+  level up your skills, and come back each day.
+</p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/voidexio/aetherys/main/Aetherys-Moonlit-Sanctuary.gif" alt="Aetherys" width="100%"></p>
 
@@ -10,18 +17,26 @@ The long-term vision is classless, permanent progression with both active and id
 
 ## Commands
 
+`<required>` `[optional]`
+
 | Command | What it does |
 | --- | --- |
-| `/start [name]` | Create your character (you start in the Village with a Stone Hatchet) |
-| `/forage` | Gather berries, wildflowers, mushrooms and acorns (watch for a rare four-leaf clover) |
-| `/fish` | Cast a line for minnows and trout (and the rare Golden Koi) |
-| `/farm` | Grow turnips, carrots, strawberries and pumpkins (unlocks at level 2) |
-| `/travel <location>` | Move to another place, like Whisperwood Grove |
-| `/chop` | Chop oak logs, twigs and sap in Whisperwood Grove (needs a hatchet) |
-| `/daily` | Claim daily Aether Shards and energy, with a streak bonus |
-| `/profile [user]` | See level, skills, energy, Aether Shards, streak and location, or a friend's |
-| `/inventory [user]` | Browse your items and tools, or a friend's |
-| `/help`, `/ping` | Command list and bot status |
+| `/start [name]` | Create your character |
+| `/forage` | Gather in the meadow and woods |
+| `/fish` | Fish at the river |
+| `/farm` | Tend your farm (level 2+) |
+| `/travel <location>` | Move to another location |
+| `/chop` | Chop wood (Whisperwood Grove, needs a hatchet) |
+| `/idle` | Keep doing an activity while you're away ([[Idle]]) |
+| &nbsp;&nbsp;└ `start <activity>` | Start an activity |
+| &nbsp;&nbsp;└ `status` | See what's ready to collect |
+| &nbsp;&nbsp;└ `claim` | Collect what you gathered |
+| &nbsp;&nbsp;└ `stop [forfeit]` | Stop your away activity |
+| `/daily` | Daily Aether Shards and energy |
+| `/profile [user]` | Level, skills, energy, shards, streak, location |
+| `/inventory [user]` | Your items, grouped by type |
+| `/help` | Command list |
+| `/ping` | Check the bot is online |
 
 ## How it plays
 
