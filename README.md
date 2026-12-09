@@ -22,7 +22,7 @@ The long-term vision is classless, permanent progression with both active and id
 | `/start [name]` | Create your character |
 | `/forage` | Gather in the meadow and woods |
 | `/fish` | Fish at the river |
-| `/farm` | Tend your farm (level 2+) |
+| `/farm` | Tend your farm (level 6+) |
 | `/travel <location>` | Move to another location |
 | `/chop` | Chop wood (Whisperwood Grove, needs a hatchet) |
 | `/idle` | Keep doing an activity while you're away ([wiki](../../wiki/Idle)) |
@@ -39,9 +39,9 @@ The long-term vision is classless, permanent progression with both active and id
 ## 🌿 How it plays
 
 - ⚡ **Energy:** Activities cost energy. You have up to 100, and it refills slowly over time (full in about 5 hours).
-- ⭐ **Levels and skills:** Every activity earns character XP. Foraging, Fishing, Farming and Woodcutting also level up on their own as you practise them.
+- ⭐ **Levels and skills:** Foraging, Fishing, Farming and Woodcutting level up as you practise them, up to level 99. Your level is the total of all your skill levels.
 - 🌲 **Locations:** Some activities only happen in certain places. Use `/travel` to get there. Travel is free.
-- 💤 **Idle play:** Start an activity with `/idle start` and it keeps going while you're away. It uses no energy and gives items and half XP, but no Aether Shards. Time counts up to a limit that grows with your level (30 minutes at first, up to 8 hours).
+- 💤 **Idle play:** Start an activity with `/idle start` and it keeps going while you're away. It uses no energy and gives items and half the skill XP, but no Aether Shards. Time counts up to a limit that grows with your level (30 minutes at first, up to 8 hours).
 - 🪓 **Tools:** Some activities need a tool in your inventory. Tools are never used up.
 - 💎 **Aether Shards:** Crystallized aether from the realm of Aetherys, the game's currency. New players start with 25.
 - 🎁 **Daily reward:** Shards and energy every day, with a bonus that grows for each day in a row (up to 7 days).
