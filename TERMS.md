@@ -72,7 +72,7 @@ play, we store:
 |---|---|
 | Your Discord user ID | To link your game progress to your account |
 | The character name you choose (or your Discord display name, if you don't choose one) | Shown on your profile |
-| Game progress: Aether Shards, XP, level, skill XP and levels, energy, inventory items, current in-game location, daily streak, the activity you're doing while away (`/idle`) | To run the game |
+| Game progress: Aether Shards, level, skill XP and levels, energy, inventory items, current in-game location, daily streak, the activity you're doing while away (`/idle`) | To run the game |
 | Aether Shard history: each time shards are added or removed, the amount, the reason (for example "daily"), your balance afterwards, the time, and the ID of the Discord command that caused it | To keep balances accurate and stop rewards being paid twice |
 | Timestamps: when you created your character, last claimed `/daily`, last energy update, when your unclaimed `/idle` time started | Energy regeneration, daily rewards and idle rewards |
 
